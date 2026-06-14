@@ -1,0 +1,5 @@
+notion-client==2.2.1
+python-telegram-bot==21.5
+anthropic>=0.109.1
+apscheduler==3.10.4
+python-dotenv==1.0.1

@@ -1,0 +1,6 @@
+.env
+bot.log
+.checkin_state.json
+__pycache__/
+*.pyc
+.DS_Store
